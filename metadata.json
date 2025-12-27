@@ -1,0 +1,7 @@
+{
+  "name": "မြန်မာ စကားပြော-စာသားပြောင်း အစည်းအဝေး အထောက်အကူပြု ကိရိယာ",
+  "description": "A real-time Myanmar language speech-to-text meeting assistant that provides live transcription and automated AI summaries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
